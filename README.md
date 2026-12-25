@@ -1,6 +1,6 @@
 <!-- ==================== MAIN BANNER ==================== -->
 
-<img src="./assets/images/new-banner.png" alt="Main Banner" width="100%">
+<img src="assets/images/Minimal LEGO Character Portrait on White for X.png" alt="Main Banner" width="100%">
 
 
 <!-- ==================== ABOUT ME ==================== -->
